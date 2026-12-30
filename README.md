@@ -1,58 +1,29 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Nathanaël Lecron
 
-###
+**Software Engineer** · Apprentice @ SNCF Voyageurs · CODA Orléans · France
 
-<p align="left">My name is Nathanaël and I'm a software engineer student, from Orléans, France</p>
+I build web products end to end, from database schema to UI, and I enjoy working close to the metal in C and C++. I care about clean, maintainable code.
 
-###
+[Portfolio](https://itsnathanael.com) · [GitHub](https://github.com/nathanael-lcr)
 
-<h2 align="left">About me</h2>
+## Some of my projects
 
-###
+- **[SDL-Synth](https://github.com/nathanael-lcr/SDL-Synth)**: live music creation through code. *C*
+- **[vulkan-sdl3-starter](https://github.com/nathanael-lcr/vulkan-sdl3-starter)**: a starting point for Vulkan graphics with SDL3. *C++*
+- **[TabSmith](https://github.com/nathanael-lcr/TabSmith.git)**: a guitar rhythm game based on pitch detection and timing. *C / JS*
+- **[Ledgely](https://github.com/nathanael-lcr/Ledgely)**: invoicing, quotes and expense reports in one tool. *TypeScript*
+- **Next up:** writing an LLM from scratch in C.
+  
+## Tech stack
 
-<p align="left">Coding since 2018.<br>I'm currently learning Angular<br> Goals: Grow my professional network and coding skills</p>
+| Area | Technologies |
+|---|---|
+| Systems & graphics | C, C++, SDL, Vulkan, Linux |
+| Frontend | TypeScript, React, Next.js, Tailwind CSS |
+| Backend & data | Node.js, Java, PostgreSQL |
+| Tooling | Git, Docker |
+| Also | Python, PHP |
 
-###
+---
 
-<h2 align="left">I code with</h2>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-</div>
-
-###
-
-<h2 align="left">My socials :</h2>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/nathanaël-lecron/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://stackoverflow.com/users/15823329/nathana%c3%abl-lecron" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/stackoverflow/default.svg" width="52" height="40" alt="stackoverflow logo"  />
-  </a>
-</div>
-
-###
+Open to software engineering opportunities, full-stack or systems. Let's talk.
