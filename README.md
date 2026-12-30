@@ -12,7 +12,7 @@ Building software across the stack, from database architecture to user interface
 
 | GITHUB ACTIVITY | SELECTED PROJECTS |
 |:---|:---|
-| ![GitStats](https://gitstats.org/badge/nathanael-lcr) | **01 / [SDL-Synth](https://github.com/nathanael-lcr/SDL-Synth)**<br>Live music creation through code.`C`<br><br>**02 / [vulkan-sdl3-starter](https://github.com/nathanael-lcr/vulkan-sdl3-starter)**<br>A starting point for Vulkan graphics development with SDL3.`C++`<br><br>**03 / [TabSmith](https://github.com/nathanael-lcr/TabSmith)**<br>A guitar rhythm game based on pitch detection and timing.`C` · `JavaScript`<br><br>**04 / [Ledgely](https://github.com/nathanael-lcr/Ledgely)**<br>Invoicing, quotes and expense reports in one tool.`TypeScript` |
+| ![Activité des 12 derniers mois](./activity.svg) | **01 / [SDL-Synth](https://github.com/nathanael-lcr/SDL-Synth)**<br>Live music creation through code.`C`<br><br>**02 / [vulkan-sdl3-starter](https://github.com/nathanael-lcr/vulkan-sdl3-starter)**<br>A starting point for Vulkan graphics development with SDL3.`C++`<br><br>**03 / [TabSmith](https://github.com/nathanael-lcr/TabSmith)**<br>A guitar rhythm game based on pitch detection and timing.`C` · `JavaScript`<br><br>**04 / [Ledgely](https://github.com/nathanael-lcr/Ledgely)**<br>Invoicing, quotes and expense reports in one tool.`TypeScript` |
 
 ---
 
